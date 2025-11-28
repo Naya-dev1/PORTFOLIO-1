@@ -77,9 +77,14 @@ const Projects = () => {
 
         <div className=" flex flex-col md:gap-[120px] gap-[96px] md:mt-[80px] mt-[64px]">
           {projects.map((project) => (
-            <div className=" flex lg:flex-row flex-col md:gap-[48px] gap-10  lg:items-center">
-              <div className="lg:max-w-[600px] w-full md:h-[600px] h-[343px] md:pt-4  pt-2.5 bg-[#1A1A1A] rounded-[12px]  transition-transform duration-300 ease-in-out
-    hover:-translate-y-2 hover:bg-[#2A2A2A]">
+            <div
+              key={project.id}
+              className=" flex lg:flex-row flex-col md:gap-[48px] gap-10  lg:items-center"
+            >
+              <div
+                className="lg:max-w-[600px] w-full md:h-[600px] h-[343px] md:pt-4  pt-2.5 bg-[#1A1A1A] rounded-[12px]  transition-transform duration-300 ease-in-out
+    hover:-translate-y-2 hover:bg-[#2A2A2A]"
+              >
                 <p
                   className="text-[#FFFFFF] text-[14px] font-medium py-2 px-4 bg-[#0A0A0A]  w-[145px] rounded-[100px]
                  md:mb-[73px] mb-4 md:ml-4 ml-2.5  "
