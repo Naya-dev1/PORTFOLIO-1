@@ -38,10 +38,10 @@ const Contact = () => {
 
     try {
       await emailjs.sendForm(
-        "service_546tnwn",
-        "template_vc6z2wq",
+        import.meta.env.VITE_EMAILJS_SERVICE_ID,
+        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
         form.current,
-        "BfGHJMa65lYeKfs3Q"
+        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
       );
 
       toast.success("Message sent successfully");

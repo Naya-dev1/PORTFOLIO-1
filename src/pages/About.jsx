@@ -62,7 +62,7 @@ const About = () => {
                   className="bg-[#0A0A0A] rounded-full flex justify-center items-center"
                 >
                   <motion.a
-                    href="/DOC-20250901-WA0040._20250914_092314_0000 (1).pdf"
+                    href="/public/Stephanie-C.-Onyekwelibe-FlowCV-Resume-20251217 (1).pdf"
                     download
                     className="flex justify-center items-center"
                     variants={{
