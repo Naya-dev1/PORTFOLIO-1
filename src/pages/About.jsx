@@ -2,8 +2,8 @@ import React from "react";
 import linked from "../assets/bxl-linkedin.svg.png";
 import git from "../assets/bxl-github.svg.png";
 import profile from "../assets/WhatsApp Image 2025-09-10 at 21.25.20 (1).jpeg";
-import insta from "../assets/bxl-instagram.svg.png";
-import tweet from "../assets/tweet.png";
+// import insta from "../assets/bxl-instagram.svg.png";
+// import tweet from "../assets/tweet.png";
 import cv from "../assets/bx-download.svg.png";
 import Contact from "../components/Contact";
 import { motion } from "motion/react";
@@ -20,19 +20,20 @@ const About = () => {
           <div className="flex flex-col gap-10 md:gap-[48px]">
             <div className="md:w-[704px] flex flex-col gap-[16px] pe-[20px] ">
               <p className="md:text-[32px] text-[24px] text-[#FFFFFF] font-medium leading-[140%]">
-                I am a full-stack developer passionate about creating
-                interactive and engaging web experiences.
+                Full-Stack Developer building responsive, user-focused web
+                applications, where logic meets creativity and every project is
+                a chance to grow.
               </p>
               <p className="text-[18px] font-normal text-[#C7C7C7]">
                 My journey into tech started with a love for reading novels and
-                a fascination with how ideas take shape. This curiosity led me
-                to programming, where I discovered the thrill of transforming
-                abstract concepts into functional, user-friendly designs. Over
-                time, I have built a solid foundation in both front-end and
-                back-end development, constantly exploring new technologies and
-                creative approaches. Coding for me is where logic meets
-                creativity, and every project is an opportunity to innovate and
-                learn.
+                a fascination with how ideas take shape. That curiosity led me
+                to programming, where I discovered the thrill of turning
+                abstract concepts into real, functional things people can use. I
+                have built a solid foundation across the full stack; from
+                translating Figma designs into clean frontend interfaces to
+                owning backend API routes on a production team. I write clean,
+                well-structured code that any developer can read and build on,
+                and when there is a problem to solve, I figure it out.
               </p>
             </div>
 
@@ -80,7 +81,7 @@ const About = () => {
               </motion.div>
 
               <a
-                href="https://www.linkedin.com/in/stephanie-onyekwelibe-97228323b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                href="https://www.linkedin.com/in/onyekwelibe-stephanie"
                 target="_blank"
                 className="bg-[#222222] md:w-[54px] md:h-[54px] w-[48px] h-[48px] rounded-[100px] flex justify-center items-center"
               >
@@ -159,7 +160,7 @@ const About = () => {
                     Full-Stack Intern
                   </h4>
                   <p className="text-[#C7C7C7] font-normal text-[16px] md:text-[18px]">
-                    Nov 2025 — Present
+                    Dec 2025 — Feb 2026
                   </p>
                 </div>
 
@@ -168,32 +169,11 @@ const About = () => {
                 </p>
               </div>
               <p className="text-[#C7C7C7] leading-[160%] md:leading-[150%] font-normal text-[16px] md:text-[18px]">
-                Currently interning at Tech Studio, completing hands-on
-                full-stack development tasks. Building responsive, interactive
-                web applications while adhering to best practices for
-                accessibility and scalable design.
-              </p>
-            </div>
-            <div className="flex flex-col md:gap-4 gap-3">
-              <div>
-                <div className="flex md:flex-row flex-col gap-1 md:gap-0 md:justify-between md:items-center">
-                  <p className="md:text-[24px] text-[18px] text-[#FFFFFF] font-medium">
-                    Full-Stack Web Development Training
-                  </p>
-                  <p className="text-[#C7C7C7] font-normal text-[16px] md:text-[18px]">
-                    Apr 2025 — Aug 2025
-                  </p>
-                </div>
-                <p className="text-[#D3E97A] mt-1 md:mt-0 font-normal text-[16px] md:text-[18px]">
-                  Tech Studio Academy
-                </p>
-              </div>
-              <p className="text-[#C7C7C7] font-normal text-[16px] md:text-[18px]">
-                Completed an intensive full-stack web development program at
-                Tech Studio Academy, gaining hands-on experience through
-                multiple projects. Learned best practices for accessibility,
-                responsive design, and preparing for real-world software
-                development challenges.
+                Worked within a 16-person cross-functional team to deliver a
+                production-grade job listing platform. Owned all job-related
+                RESTful API routes in Express, resolved a critical Cloudinary
+                integration failure, and translated Figma designs into
+                responsive frontend pages.
               </p>
             </div>
           </div>

@@ -23,10 +23,7 @@ const Home = () => {
             HI, I AM ONYEKWELIBE STEPHANIE.
           </h1>
           <p className="text-[#C7C7C7] md:text-[18px] text-[16px] md:leading-[150%] leading-[160%] ">
-            I’m a frontend developer passionate about crafting modern,
-            responsive, and interactive web experiences. I focus on building
-            clean, functional interfaces that are both creative and
-            user-friendly.
+           I'm a Full-Stack Developer who builds responsive, user-focused web applications; from translating Figma designs into clean frontend interfaces to owning backend API routes on production teams. I write well-structured code that any developer can read and build on.
           </p>
 
           <div className="flex items-center gap-4">
@@ -71,7 +68,7 @@ const Home = () => {
             </motion.div>
 
             <a
-              href="https://www.linkedin.com/in/stephanie-onyekwelibe-97228323b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              href="https://www.linkedin.com/in/onyekwelibe-stephanie"
               target="_blank"
               className="bg-[#222222] w-[54px] h-[54px] rounded-[100px] flex justify-center items-center"
             >

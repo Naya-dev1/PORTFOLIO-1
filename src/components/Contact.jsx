@@ -41,7 +41,7 @@ const Contact = () => {
         import.meta.env.VITE_EMAILJS_SERVICE_ID,
         import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
         form.current,
-        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+        import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
       );
 
       toast.success("Message sent successfully");
@@ -69,10 +69,10 @@ const Contact = () => {
                   Say hello at
                 </p>
                 <a
-                  href="mailto:stephaniechi74@gmail.com"
+                  href="mailto:stephanie.onyekwelibe@gmail.com"
                   className="md:text-[18px] text-[16px]  text-[#FFFFFF] border-b border-[#D3E97A]              transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:text-[#D3E97A]"
                 >
-                  stephaniechi74@gmail.com
+                  stephanie.onyekwelibe@gmail.com
                 </a>
               </div>
 
@@ -92,7 +92,7 @@ const Contact = () => {
 
             <div className="flex gap-6 items-center">
               <a
-                href="https://www.linkedin.com/in/stephanie-onyekwelibe-97228323b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                href="https://www.linkedin.com/in/onyekwelibe-stephanie"
                 target="_blank"
               >
                 <img src={linked} alt="" />

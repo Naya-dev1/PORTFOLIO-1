@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import arrow from "../assets/Vector (10).png";
 import git from "../assets/bxl-github.svg.png";
-import tidoy from "/public/tidoy.png";
+import worknest from "/public/worknest.png";
 import goal from "/public/Goal.png";
 import beta from "/public/beta.png";
 import belle from "/public/belle-full.png";
@@ -10,18 +10,16 @@ import belle from "/public/belle-full.png";
 const projects = [
   {
     id: 1,
-    title: "Modern Airbnb-style booking platform",
+    title: "WorkNest — Job Listing Platform",
     description:
-      "TIDOY is a full-stack accommodation booking platform inspired by Airbnb. Built collaboratively with a small team, the application features secure user authentication, location-based property search, dedicated property pages, and a streamlined booking and payment flow. I contributed to both the frontend and backend, integrating responsive UI components and building API endpoints to handle listings, filters, and user management.",
-
+      "WorkNest is a production-grade job listing platform built collaboratively with a 16-person cross-functional team during my internship at Tech Studio Academy. Admins can post, manage, and close jobs while tracking applications. Users can browse, search, filter, apply, and save listings. I owned all job-related RESTful API routes on the backend and contributed responsive UI pages translated from Figma designs.",
     tag: "Team Project",
-    year: "2025",
-    role: "Full-stack Developer",
-    image: tidoy,
-    liveDemo: "https://tidoy-main-seven.vercel.app",
-    github: "https://github.com/Naya-dev1/Tidoy-Main.git",
+    year: "2026",
+    role: "Full-Stack Developer (Backend focused)",
+    image: worknest,
+    liveDemo: "https://worknest-one.vercel.app",
+    github: "https://github.com/Wayles-D/Worknest",
   },
-
   {
     id: 2,
     title: "Goal Website for Tracking Goals",
