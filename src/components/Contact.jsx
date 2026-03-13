@@ -81,7 +81,7 @@ const Contact = () => {
                   For more info, here’s my
                 </p>
                 <a
-                  href="/DOC-20250901-WA0040._20250914_092314_0000 (1).pdf"
+                  href="/Stephanie_Onyekwelibe_CV.docx"
                   download
                   className="md:text-[18px] text-[16px]  text-[#FFFFFF] border-b border-[#D3E97A]"
                 >
